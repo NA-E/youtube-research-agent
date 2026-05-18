@@ -1,0 +1,35 @@
+# YouTube Research Scout configuration. Edit freely between runs.
+
+# Search queries the scout runs against YouTube every week.
+# Tip: be specific. "claude code" returns better signal than "AI".
+keywords:
+  - "claude code"
+  - "claude anthropic"
+  - "claude api"
+  - "anthropic agent"
+  - "chatgpt new feature"
+  - "openai codex"
+  - "gpt-5"
+  - "openai agents sdk"
+  - "AI product engineer"
+  - "chief AI officer"
+
+# How far back to look. 7 = weekly cadence. Bump higher for the first run.
+lookback_days: 7
+
+# Per-keyword cap on YouTube search results.
+max_videos_per_keyword: 8
+
+# Hard cap across the whole run (after dedupe + filtering).
+max_total_videos: 30
+
+# Skip Shorts and quick reactions.
+min_duration_seconds: 180
+
+# Cap on transcript chars passed to Claude per video. Keeps prompt size sane.
+transcript_char_limit: 6000
+
+# Channels to always pull from regardless of keyword search (channel IDs, not handles).
+# Leave empty to skip. Use https://www.streamweasels.com/tools/youtube-channel-id-and-user-id-convertor/
+# to convert a @handle to a channel ID (starts with "UC").
+priority_channels: []

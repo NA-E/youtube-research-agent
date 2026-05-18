@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python scripts/fetch_videos.py:*)",
+      "Bash(python scripts/publish_brief.py:*)",
+      "Bash(python3 scripts/fetch_videos.py:*)",
+      "Bash(python3 scripts/publish_brief.py:*)",
+      "Bash(git pull:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(ls:*)",
+      "Read(./reports/**)",
+      "Read(./config/**)",
+      "Write(./reports/**)",
+      "Write(./config/feedback.md)",
+      "Edit(./config/feedback.md)"
+    ]
+  }
+}
